@@ -4,6 +4,8 @@ import torch
 import os
 from pathlib import Path
 
+import utils.transport
+import utils.session
 # ====== Configuration ======
 audio_path = "unseen_audio_data/rw-unseen-001.mp3"
 output_dir = "transcription_output"
